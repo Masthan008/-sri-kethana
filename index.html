@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Kethana Multi Speciality Hospital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <div class="theme-toggle">
+        <button id="theme-btn"><i class="fas fa-moon"></i></button>
+    </div>
+    
+    <!-- Floating Elements -->
+    <div class="floating-elements">
+        <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+1234567890" class="emergency-float">
+            <i class="fas fa-phone"></i>
+            <span>Emergency</span>
+        </a>
+    </div>
+    
+    <!-- Header -->
+    <header class="glass-header">
+        <div class="logo">
+            <h1>Sri Kethana</h1>
+            <p>Multi Speciality Hospital</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+    </header>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h2>Healing with Flow</h2>
+            <p>Experience healthcare that flows like water, adapting to your needs with precision and care.</p>
+            <div class="buttons">
+                <button class="blob-btn">
+                    Book Appointment
+                    <span class="blob-btn__inner">
+                        <span class="blob-btn__blobs">
+                            <span class="blob-btn__blob"></span>
+                            <span class="blob-btn__blob"></span>
+                            <span class="blob-btn__blob"></span>
+                            <span class="blob-btn__blob"></span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+        </div>
+        <canvas id="liquid-canvas"></canvas>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>About Sri Kethana Hospital</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Founded in 2005, Sri Kethana Multi Speciality Hospital has been at the forefront of healthcare innovation, combining cutting-edge technology with compassionate care. Our mission is to provide accessible, high-quality medical services that flow seamlessly with the needs of our community.</p>
+                    <p>With over 200 dedicated healthcare professionals and state-of-the-art facilities, we offer comprehensive medical care across multiple specialties. Our patient-centered approach ensures that every individual receives personalized treatment in a healing environment.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/hospital-building.jpg" alt="Sri Kethana Hospital Building">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-grid" id="services-grid"></div>
+        </div>
+    </section>
+    
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors-section">
+        <div class="container">
+            <h2>Our Doctors</h2>
+            <div class="doctors-grid" id="doctors-grid"></div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2>Patient Testimonials</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card glass-card">
+                    <p>"The care I received at Sri Kethana was exceptional. The doctors and staff treated me with kindness and professionalism throughout my treatment."</p>
+                    <div class="testimonial-author">
+                        <h4>John Doe</h4>
+                        <p>Cardiology Patient</p>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <p>"I was amazed by the state-of-the-art facilities and the expertise of the medical team. My recovery was faster than I expected."</p>
+                    <div class="testimonial-author">
+                        <h4>Jane Smith</h4>
+                        <p>Orthopedic Patient</p>
+                    </div>
+                </div>
+                <div class="testimonial-card glass-card">
+                    <p>"From the moment I walked in, I felt cared for. The nurses were attentive and the doctors explained everything clearly. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <h4>Robert Johnson</h4>
+                        <p>Neurology Patient</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <h2>Health Resources</h2>
+            <div class="resources-content">
+                <div class="gallery">
+                    <h3>Our Facility</h3>
+                    <div class="gallery-grid">
+                        <img src="images/facility1.jpg" alt="Hospital Facility 1">
+                        <img src="images/facility2.jpg" alt="Hospital Facility 2">
+                        <img src="images/facility3.jpg" alt="Hospital Facility 3">
+                        <img src="images/facility4.jpg" alt="Hospital Facility 4">
+                        <img src="images/facility5.jpg" alt="Hospital Facility 5">
+                    </div>
+                </div>
+                <div class="health-tips">
+                    <h3>Health Tips</h3>
+                    <div class="tip-card glass-card">
+                        <h4>Stay Hydrated</h4>
+                        <p>Drink at least 8 glasses of water daily to maintain optimal health and support bodily functions.</p>
+                    </div>
+                    <div class="tip-card glass-card">
+                        <h4>Regular Exercise</h4>
+                        <p>Aim for 30 minutes of moderate exercise daily to keep your heart healthy and boost your immune system.</p>
+                    </div>
+                    <div class="tip-card glass-card">
+                        <h4>Balanced Diet</h4>
+                        <p>Eat a variety of fruits, vegetables, lean proteins, and whole grains for balanced nutrition.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="faqs">
+                <h3>Frequently Asked Questions</h3>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What are your visiting hours?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our visiting hours are from 10:00 AM to 8:00 PM daily. However, ICU visiting hours are restricted to 11:00 AM - 12:00 PM and 5:00 PM - 6:00 PM.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you accept insurance?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we accept most major insurance providers. Please contact our billing department for specific information about your insurance coverage.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How do I book an appointment?</h4>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can book an appointment online through our website, by calling our reception, or by using our mobile app. Walk-ins are also welcome for urgent care.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Health Street, Medical City, State 12345</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-890</p>
+                    <p><i class="fas fa-envelope"></i> info@srikethana.com</p>
+                    <p><i class="fas fa-clock"></i> Open 24/7 for Emergencies</p>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <input type="tel" placeholder="Phone Number" required>
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit" class="blob-btn">
+                            Send Message
+                            <span class="blob-btn__inner">
+                                <span class="blob-btn__blobs">
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                </span>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-placeholder">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.835434509374!2d144.9537353153164!3d-37.8172099797516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0x5045675218ce7e0!2sMelbourne%20VIC%20Australia!5e0!3m2!1sen!2sus!4v1635789234567!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="glass-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Sri Kethana</h3>
+                    <p>Multi Speciality Hospital</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Doctors</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter for health tips and hospital updates.</p>
+                    <form>
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit" class="blob-btn">
+                            Subscribe
+                            <span class="blob-btn__inner">
+                                <span class="blob-btn__blobs">
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                </span>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Sri Kethana Multi Speciality Hospital. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- SVG for Gooey Effect -->
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: block; height: 0; width: 0;">
+        <defs>
+            <filter id="goo">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"></feGaussianBlur>
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo"></feColorMatrix>
+                <feBlend in="SourceGraphic" in2="goo"></feBlend>
+            </filter>
+        </defs>
+    </svg>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
