@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Kethana Multi Speciality Hospital - Healing with Flow</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Theme Toggle (Floating) -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="floating-whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Emergency Call Button -->
+    <a href="tel:+911234567890" class="emergency-call" aria-label="Emergency Call">
+        <i class="fas fa-phone-alt"></i>
+        <span>Emergency</span>
+    </a>
+
+    <!-- Liquid Fill Animation Overlay -->
+    <div class="liquid-fill-overlay"></div>
+
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-heartbeat"></i>
+                <span>Sri Kethana</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#doctors" class="nav__link">Doctors</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#resources" class="nav__link">Resources</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <canvas id="liquid-canvas"></canvas>
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <span class="hero__subtitle">Welcome to Excellence in Healthcare</span>
+                    <h1 class="hero__title">
+                        Healing with <span class="gradient-text">Flow</span>
+                    </h1>
+                    <p class="hero__description">
+                        Where compassion meets cutting-edge medical technology. 
+                        Your health, our priority. Experience world-class healthcare 
+                        in a serene, modern environment.
+                    </p>
+                    
+                    <!-- Liquid Button -->
+                    <div class="hero__buttons">
+                        <button class="blob-btn" id="appointment-btn">
+                            Book Appointment
+                            <span class="blob-btn__inner">
+                                <span class="blob-btn__blobs">
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                </span>
+                            </span>
+                        </button>
+                        
+                        <button class="glass-btn">
+                            <i class="fas fa-play"></i>
+                            Watch Video
+                        </button>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="hero__stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-target="15000">0</h3>
+                            <p class="stat-label">Happy Patients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-target="30">0</h3>
+                            <p class="stat-label">Expert Doctors</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-target="25">0</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number" data-target="50">0</h3>
+                            <p class="stat-label">Awards Won</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Floating Elements -->
+                <div class="hero__decorations">
+                    <div class="water-drop drop-1"></div>
+                    <div class="water-drop drop-2"></div>
+                    <div class="water-drop drop-3"></div>
+                    <div class="ripple ripple-1"></div>
+                    <div class="ripple ripple-2"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">About Our Hospital</span>
+                    <h2 class="section__title">Dedicated to Your <span class="gradient-text">Wellness</span></h2>
+                </div>
+
+                <div class="about__container">
+                    <div class="about__image">
+                        <div class="glass-card">
+                            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800" alt="Hospital Building">
+                            <div class="about__badge glass-card">
+                                <i class="fas fa-award"></i>
+                                <div>
+                                    <h4>25+ Years</h4>
+                                    <p>Excellence</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about__content">
+                        <p class="about__text">
+                            <strong>Sri Kethana Multi Speciality Hospital</strong> has been at the forefront of healthcare 
+                            excellence for over 25 years. Our state-of-the-art facility combines advanced medical 
+                            technology with compassionate care to provide comprehensive treatment across multiple specialties.
+                        </p>
+                        <p class="about__text">
+                            We believe in treating the whole person, not just the illness. Our team of expert physicians, 
+                            nurses, and support staff work together to ensure every patient receives personalized, 
+                            evidence-based care in a comfortable and healing environment.
+                        </p>
+
+                        <div class="about__features">
+                            <div class="feature-item glass-card">
+                                <i class="fas fa-hospital"></i>
+                                <h4>Modern Facilities</h4>
+                                <p>State-of-the-art equipment and infrastructure</p>
+                            </div>
+                            <div class="feature-item glass-card">
+                                <i class="fas fa-user-md"></i>
+                                <h4>Expert Team</h4>
+                                <p>Highly qualified and experienced doctors</p>
+                            </div>
+                            <div class="feature-item glass-card">
+                                <i class="fas fa-clock"></i>
+                                <h4>24/7 Emergency</h4>
+                                <p>Round-the-clock emergency services</p>
+                            </div>
+                            <div class="feature-item glass-card">
+                                <i class="fas fa-heart"></i>
+                                <h4>Patient Care</h4>
+                                <p>Compassionate and personalized treatment</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Our Specialties</span>
+                    <h2 class="section__title">Comprehensive <span class="gradient-text">Healthcare Services</span></h2>
+                </div>
+
+                <div class="services__grid" id="services-grid">
+                    <!-- Services will be dynamically generated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors Section -->
+        <section class="doctors section" id="doctors">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Our Medical Team</span>
+                    <h2 class="section__title">Meet Our <span class="gradient-text">Expert Doctors</span></h2>
+                    <p class="section__description">
+                        Our team of highly qualified specialists is dedicated to providing exceptional care
+                    </p>
+                </div>
+
+                <div class="doctors__filter">
+                    <button class="filter-btn active" data-filter="all">All Specialists</button>
+                    <button class="filter-btn" data-filter="cardiology">Cardiology</button>
+                    <button class="filter-btn" data-filter="neurology">Neurology</button>
+                    <button class="filter-btn" data-filter="orthopedics">Orthopedics</button>
+                    <button class="filter-btn" data-filter="pediatrics">Pediatrics</button>
+                </div>
+
+                <div class="doctors__grid" id="doctors-grid">
+                    <!-- Doctors will be dynamically generated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Patient Stories</span>
+                    <h2 class="section__title">What Our Patients <span class="gradient-text">Say</span></h2>
+                </div>
+
+                <div class="testimonials__slider" id="testimonials-slider">
+                    <!-- Testimonials will be dynamically generated -->
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" id="prev-testimonial">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="slider-btn next-btn" id="next-testimonial">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section class="resources section" id="resources">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Health Resources</span>
+                    <h2 class="section__title">Gallery & <span class="gradient-text">Health Tips</span></h2>
+                </div>
+
+                <!-- Tabs -->
+                <div class="resources__tabs">
+                    <button class="tab-btn active" data-tab="gallery">Gallery</button>
+                    <button class="tab-btn" data-tab="tips">Health Tips</button>
+                    <button class="tab-btn" data-tab="faqs">FAQs</button>
+                </div>
+
+                <!-- Gallery Tab -->
+                <div class="tab-content active" id="gallery">
+                    <div class="gallery__grid" id="gallery-grid">
+                        <!-- Gallery items will be generated -->
+                    </div>
+                </div>
+
+                <!-- Health Tips Tab -->
+                <div class="tab-content" id="tips">
+                    <div class="tips__grid" id="tips-grid">
+                        <!-- Tips will be generated -->
+                    </div>
+                </div>
+
+                <!-- FAQs Tab -->
+                <div class="tab-content" id="faqs">
+                    <div class="faqs__container" id="faqs-container">
+                        <!-- FAQs will be generated -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Get In Touch</span>
+                    <h2 class="section__title">Contact <span class="gradient-text">Us</span></h2>
+                </div>
+
+                <div class="contact__container">
+                    <div class="contact__info">
+                        <div class="contact__card glass-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h4>Address</h4>
+                            <p>123 Medical District,<br>Bangalore, Karnataka 560001</p>
+                        </div>
+                        <div class="contact__card glass-card">
+                            <i class="fas fa-phone"></i>
+                            <h4>Phone</h4>
+                            <p>+91 123 456 7890<br>+91 098 765 4321</p>
+                        </div>
+                        <div class="contact__card glass-card">
+                            <i class="fas fa-envelope"></i>
+                            <h4>Email</h4>
+                            <p>info@srikethana.com<br>appointments@srikethana.com</p>
+                        </div>
+                        <div class="contact__card glass-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Working Hours</h4>
+                            <p>24/7 Emergency Services<br>OPD: 9 AM - 8 PM</p>
+                        </div>
+                    </div>
+
+                    <form class="contact__form glass-card" id="contact-form">
+                        <div class="form__group">
+                            <input type="text" class="form__input" placeholder="Your Name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form__group">
+                            <input type="email" class="form__input" placeholder="Your Email" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="form__group">
+                            <input type="tel" class="form__input" placeholder="Your Phone" required>
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="form__group">
+                            <select class="form__input" required>
+                                <option value="">Select Department</option>
+                                <option value="emergency">Emergency</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="neurology">Neurology</option>
+                                <option value="orthopedics">Orthopedics</option>
+                                <option value="pediatrics">Pediatrics</option>
+                            </select>
+                            <i class="fas fa-hospital"></i>
+                        </div>
+                        <div class="form__group">
+                            <textarea class="form__input" placeholder="Your Message" rows="4" required></textarea>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <button type="submit" class="blob-btn">
+                            Send Message
+                            <span class="blob-btn__inner">
+                                <span class="blob-btn__blobs">
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                    <span class="blob-btn__blob"></span>
+                                </span>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="map__container glass-card">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.4358!2d77.5946!3d12.9716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzE3LjgiTiA3N8KwMzUnNDAuNiJF!5e0!3m2!1sen!2sin!4v1234567890"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__container">
+                <div class="footer__column">
+                    <div class="footer__logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Sri Kethana Hospital</span>
+                    </div>
+                    <p class="footer__description">
+                        Providing exceptional healthcare with compassion and excellence since 1999.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__column">
+                    <h4 class="footer__title">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h4 class="footer__title">Departments</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Emergency Care</a></li>
+                        <li><a href="#">Cardiology</a></li>
+                        <li><a href="#">Neurology</a></li>
+                        <li><a href="#">Orthopedics</a></li>
+                        <li><a href="#">Pediatrics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h4 class="footer__title">Newsletter</h4>
+                    <p class="footer__newsletter-text">Subscribe for health tips and updates</p>
+                    <form class="newsletter__form">
+                        <input type="email" placeholder="Your email" class="newsletter__input" required>
+                        <button type="submit" class="newsletter__btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2024 Sri Kethana Multi Speciality Hospital. All rights reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SVG Filter for Gooey Effect -->
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: block; height: 0; width: 0;">
+        <defs>
+            <filter id="goo">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur"></feGaussianBlur>
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo"></feColorMatrix>
+                <feBlend in="SourceGraphic" in2="goo"></feBlend>
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- GSAP Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Vanilla Tilt -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
